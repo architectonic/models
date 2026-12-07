@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-11-30T22:37:26.947307+00:00",
+  "generated_at": "2026-12-07T22:53:53.617581+00:00",
   "buckets": {
     "coding": {
       "primary": [
@@ -19,21 +19,21 @@
         "openrouter/bodybuilder",
         "openrouter/fusion",
         "~unbiased/pareto-latest",
-        "baidu/ernie-5.5-flash-preview:free",
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
-        "google/lyria-3-clip-preview"
+        "google/lyria-3-clip-preview",
+        "google/lyria-3-pro-preview"
       ],
       "free": [],
       "fallback": [
         "mistralai/mistral-nemo",
         "inclusionai/ling-3.0-flash",
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-mini:tee",
         "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "mistralai/ministral-8b-2512:batch",
-        "openai/gpt-oss-120b:batch",
-        "~deepseek/deepseek-v4-flash-latest",
-        "deepseek/deepseek-v4.1-flash-1017:batch"
+        "openai/gpt-oss-20b"
       ],
       "candidate": [],
       "unknown": [
@@ -52,12 +52,12 @@
       "primary": [
         "openai/gpt-6.1-terra-pro:batch",
         "openai/gpt-6.1-terra:batch",
-        "tencent/hy4-preview",
         "google/gemini-3-flash-preview",
-        "qwen/qwen3.6-27b",
+        "minimax/minimax-m4",
         "google/gemini-4-hydrogen:batch",
         "~deepseek/deepseek-pro-latest",
-        "z-ai/glm-5.2"
+        "z-ai/glm-5.2",
+        "moonshotai/kimi-k3.1-pro:batch"
       ],
       "high_reasoning": [],
       "cheap": [
@@ -74,23 +74,23 @@
       "fallback": [
         "aion-labs/aion-3.0-mini",
         "aion-labs/aion-3.5-mini",
-        "deepseek/deepseek-v4-pro",
         "aion-labs/aion-2.0",
         "minimax/minimax-m2.7",
         "z-ai/glm-4.5v",
-        "deepseek/deepseek-r1-0528",
-        "openai/o3-mini:batch"
+        "mistralai/mistral-large-4-0",
+        "z-ai/glm-4.5",
+        "anthropic/claude-haiku-4.5:batch"
       ],
       "candidate": [],
       "unknown": [
-        "sao10k/l3.1-euryale-70b",
         "qwen/qwen2.5-vl-72b-instruct",
         "morph/morph-v3-fast",
         "perplexity/sonar",
         "relace/relace-apply-3",
         "aion-labs/aion-rp-llama-3.1-8b",
         "morph/morph-v3-large",
-        "openai/gpt-3.5-turbo-0613"
+        "openai/gpt-audio-mini",
+        "amazon/nova-pro-v1"
       ],
       "avoid": []
     },
@@ -111,21 +111,21 @@
         "openrouter/bodybuilder",
         "openrouter/fusion",
         "~unbiased/pareto-latest",
-        "baidu/ernie-5.5-flash-preview:free",
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
-        "google/lyria-3-clip-preview"
+        "google/lyria-3-clip-preview",
+        "google/lyria-3-pro-preview"
       ],
       "free": [],
       "fallback": [
         "mistralai/mistral-nemo",
         "inclusionai/ling-3.0-flash",
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-mini:tee",
         "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "mistralai/ministral-8b-2512:batch",
-        "openai/gpt-oss-120b:batch",
-        "~deepseek/deepseek-v4-flash-latest",
-        "deepseek/deepseek-v4.1-flash-1017:batch"
+        "openai/gpt-oss-20b"
       ],
       "candidate": [],
       "unknown": [
@@ -157,21 +157,21 @@
         "openrouter/bodybuilder",
         "openrouter/fusion",
         "~unbiased/pareto-latest",
-        "baidu/ernie-5.5-flash-preview:free",
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
-        "google/lyria-3-clip-preview"
+        "google/lyria-3-clip-preview",
+        "google/lyria-3-pro-preview"
       ],
       "free": [],
       "fallback": [
         "mistralai/mistral-nemo",
         "inclusionai/ling-3.0-flash",
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-mini:tee",
         "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "mistralai/ministral-8b-2512:batch",
-        "openai/gpt-oss-120b:batch",
-        "~deepseek/deepseek-v4-flash-latest",
-        "deepseek/deepseek-v4.1-flash-1017:batch"
+        "openai/gpt-oss-20b"
       ],
       "candidate": [],
       "unknown": [
@@ -203,21 +203,21 @@
         "openrouter/bodybuilder",
         "openrouter/fusion",
         "~unbiased/pareto-latest",
-        "baidu/ernie-5.5-flash-preview:free",
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
-        "google/lyria-3-clip-preview"
+        "google/lyria-3-clip-preview",
+        "google/lyria-3-pro-preview"
       ],
       "free": [],
       "fallback": [
         "mistralai/mistral-nemo",
         "inclusionai/ling-3.0-flash",
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-mini:tee",
         "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "mistralai/ministral-8b-2512:batch",
-        "openai/gpt-oss-120b:batch",
-        "~deepseek/deepseek-v4-flash-latest",
-        "deepseek/deepseek-v4.1-flash-1017:batch"
+        "openai/gpt-oss-20b"
       ],
       "candidate": [],
       "unknown": [
@@ -252,18 +252,18 @@
         "scaledown/extract",
         "scaledown/summarize",
         "mistralai/mistral-nemo",
-        "google/gemma-3-4b-it"
+        "sao10k/l3-lunaris-8b"
       ],
       "free": [],
       "fallback": [
-        "baidu/ernie-5.5-flash-preview:free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "nvidia/nemotron-3.5-super-vl:free",
         "openrouter/free",
         "particle-ai/particle-1:free",
-        "recursive/flint-v1.0:free",
-        "openai/gpt-oss-120b:batch"
+        "recursive/flint-v1.1:free",
+        "stealth/tinsel-alpha",
+        "~recursive/flint-latest:free"
       ],
       "candidate": [],
       "unknown": [
@@ -282,7 +282,8 @@
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "liquid/lfm-3-1.7b:free",
-        "nvidia/nemotron-3.5-lightning:free"
+        "nvidia/nemotron-3.5-lightning:free",
+        "scaledown/toolcall:free"
       ]
     },
     "planning": {
@@ -305,18 +306,18 @@
         "scaledown/extract",
         "scaledown/summarize",
         "mistralai/mistral-nemo",
-        "google/gemma-3-4b-it"
+        "sao10k/l3-lunaris-8b"
       ],
       "free": [],
       "fallback": [
-        "baidu/ernie-5.5-flash-preview:free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "nvidia/nemotron-3.5-super-vl:free",
         "openrouter/free",
         "particle-ai/particle-1:free",
-        "recursive/flint-v1.0:free",
-        "openai/gpt-oss-120b:batch"
+        "recursive/flint-v1.1:free",
+        "stealth/tinsel-alpha",
+        "~recursive/flint-latest:free"
       ],
       "candidate": [],
       "unknown": [
@@ -335,7 +336,8 @@
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "liquid/lfm-3-1.7b:free",
-        "nvidia/nemotron-3.5-lightning:free"
+        "nvidia/nemotron-3.5-lightning:free",
+        "scaledown/toolcall:free"
       ]
     },
     "reasoning": {
@@ -358,18 +360,18 @@
         "scaledown/extract",
         "scaledown/summarize",
         "mistralai/mistral-nemo",
-        "google/gemma-3-4b-it"
+        "sao10k/l3-lunaris-8b"
       ],
       "free": [],
       "fallback": [
-        "baidu/ernie-5.5-flash-preview:free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "nvidia/nemotron-3.5-super-vl:free",
         "openrouter/free",
         "particle-ai/particle-1:free",
-        "recursive/flint-v1.0:free",
-        "openai/gpt-oss-120b:batch"
+        "recursive/flint-v1.1:free",
+        "stealth/tinsel-alpha",
+        "~recursive/flint-latest:free"
       ],
       "candidate": [],
       "unknown": [
@@ -388,7 +390,8 @@
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "liquid/lfm-3-1.7b:free",
-        "nvidia/nemotron-3.5-lightning:free"
+        "nvidia/nemotron-3.5-lightning:free",
+        "scaledown/toolcall:free"
       ]
     },
     "local_dev": {
@@ -411,27 +414,27 @@
         "scaledown/extract",
         "scaledown/summarize",
         "mistralai/mistral-nemo",
-        "google/gemma-3-4b-it"
+        "sao10k/l3-lunaris-8b"
       ],
       "free": [
-        "baidu/ernie-5.5-flash-preview:free",
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "liquid/lfm-3-1.7b:free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "nvidia/nemotron-3-ultra-550b-a55b:free"
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3.5-lightning:free"
       ],
       "fallback": [
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-mini:tee",
         "openai/gpt-oss-120b:batch",
         "cohere/command-r7b-12-2024",
         "google/gemma-3-12b-it",
         "rekaai/reka-edge",
-        "google/gemma-3-27b-it",
-        "nvidia/nemotron-3.5-lightning",
-        "liquid/lfm-3-1.7b",
-        "inclusionai/ling-3.1-flash"
+        "google/gemma-4-26b-a4b-it",
+        "google/gemma-4-26b-a4b-it:tee"
       ],
       "candidate": [],
       "unknown": [
@@ -466,18 +469,18 @@
         "scaledown/extract",
         "scaledown/summarize",
         "mistralai/mistral-nemo",
-        "google/gemma-3-4b-it"
+        "sao10k/l3-lunaris-8b"
       ],
       "free": [],
       "fallback": [
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-mini:tee",
         "openai/gpt-oss-120b:batch",
         "cohere/command-r7b-12-2024",
         "google/gemma-3-12b-it",
         "rekaai/reka-edge",
-        "google/gemma-3-27b-it",
-        "nvidia/nemotron-3.5-lightning",
-        "liquid/lfm-3-1.7b",
-        "inclusionai/ling-3.1-flash"
+        "google/gemma-4-26b-a4b-it",
+        "google/gemma-4-26b-a4b-it:tee"
       ],
       "candidate": [],
       "unknown": [
@@ -491,14 +494,14 @@
         "qwen/qwen3-next-80b-a3b-instruct"
       ],
       "avoid": [
-        "baidu/ernie-5.5-flash-preview:free",
         "google/gemma-4-26b-a4b-it:free",
         "google/gemma-4-31b-it:free",
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "liquid/lfm-3-1.7b:free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "nvidia/nemotron-3-ultra-550b-a55b:free"
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3.5-lightning:free"
       ]
     }
   }
