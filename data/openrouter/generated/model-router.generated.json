@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-21T18:59:20.955697+00:00",
+  "generated_at": "2026-12-28T20:02:23.026402+00:00",
   "buckets": {
     "coding": {
       "primary": [
@@ -9,9 +9,9 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "qwen/qwen3.7-flash",
-        "mistralai/mistral-5-nano",
-        "qwen/qwen3.5-9b"
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest",
+        "deepseek/deepseek-v4.1-flash-1214:batch"
       ],
       "high_reasoning": [],
       "cheap": [
@@ -26,12 +26,12 @@
       ],
       "free": [],
       "fallback": [
+        "scaledown/toolcall-fast",
         "mistralai/mistral-nemo",
-        "inclusionai/ling-3.0-flash",
+        "meta-llama/llama-3.1-8b-instruct",
+        "mistralai/mistral-nemo:tee",
         "z-ai/glm-5.3-flash:batch",
         "thinkingmachines/inkling-2-mini",
-        "nvidia/nemotron-3.5-lightning",
-        "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "google/gemma-4-26b-a4b-it:tee"
       ],
@@ -51,13 +51,13 @@
     "documentation": {
       "primary": [
         "deepseek/deepseek-v4-pro",
-        "deepseek/deepseek-v4-pro-0813",
-        "~deepseek/deepseek-pro-latest",
         "openai/gpt-6.1-terra-pro:batch",
         "openai/gpt-6.1-terra:batch",
+        "tencent/hy4.1-flash:tee",
         "z-ai/glm-5.2",
         "google/gemini-3-flash-preview",
-        "google/gemini-4-hydrogen:batch"
+        "google/gemini-4-hydrogen:batch",
+        "google/gemini-helium:batch"
       ],
       "high_reasoning": [],
       "cheap": [
@@ -101,9 +101,9 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "qwen/qwen3.7-flash",
-        "mistralai/mistral-5-nano",
-        "qwen/qwen3.5-9b"
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest",
+        "deepseek/deepseek-v4.1-flash-1214:batch"
       ],
       "high_reasoning": [],
       "cheap": [
@@ -118,12 +118,12 @@
       ],
       "free": [],
       "fallback": [
+        "scaledown/toolcall-fast",
         "mistralai/mistral-nemo",
-        "inclusionai/ling-3.0-flash",
+        "meta-llama/llama-3.1-8b-instruct",
+        "mistralai/mistral-nemo:tee",
         "z-ai/glm-5.3-flash:batch",
         "thinkingmachines/inkling-2-mini",
-        "nvidia/nemotron-3.5-lightning",
-        "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "google/gemma-4-26b-a4b-it:tee"
       ],
@@ -147,9 +147,9 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "qwen/qwen3.7-flash",
-        "mistralai/mistral-5-nano",
-        "qwen/qwen3.5-9b"
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest",
+        "deepseek/deepseek-v4.1-flash-1214:batch"
       ],
       "high_reasoning": [],
       "cheap": [
@@ -164,12 +164,12 @@
       ],
       "free": [],
       "fallback": [
+        "scaledown/toolcall-fast",
         "mistralai/mistral-nemo",
-        "inclusionai/ling-3.0-flash",
+        "meta-llama/llama-3.1-8b-instruct",
+        "mistralai/mistral-nemo:tee",
         "z-ai/glm-5.3-flash:batch",
         "thinkingmachines/inkling-2-mini",
-        "nvidia/nemotron-3.5-lightning",
-        "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "google/gemma-4-26b-a4b-it:tee"
       ],
@@ -193,9 +193,9 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "qwen/qwen3.7-flash",
-        "mistralai/mistral-5-nano",
-        "qwen/qwen3.5-9b"
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest",
+        "deepseek/deepseek-v4.1-flash-1214:batch"
       ],
       "high_reasoning": [],
       "cheap": [
@@ -210,12 +210,12 @@
       ],
       "free": [],
       "fallback": [
+        "scaledown/toolcall-fast",
         "mistralai/mistral-nemo",
-        "inclusionai/ling-3.0-flash",
+        "meta-llama/llama-3.1-8b-instruct",
+        "mistralai/mistral-nemo:tee",
         "z-ai/glm-5.3-flash:batch",
         "thinkingmachines/inkling-2-mini",
-        "nvidia/nemotron-3.5-lightning",
-        "meta-llama/llama-3.1-8b-instruct",
         "openai/gpt-oss-20b:batch",
         "google/gemma-4-26b-a4b-it:tee"
       ],
@@ -240,9 +240,9 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "inclusionai/ling-3.0-flash",
         "z-ai/glm-5.3-flash:batch",
-        "thinkingmachines/inkling-2-mini"
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest"
       ],
       "cheap": [
         "nvidia/switchyard",
@@ -251,8 +251,8 @@
         "~unbiased/pareto-latest",
         "scaledown/extract",
         "scaledown/summarize",
-        "mistralai/mistral-nemo",
-        "sao10k/l3-lunaris-8b"
+        "scaledown/toolcall-fast",
+        "mistralai/mistral-nemo"
       ],
       "free": [],
       "fallback": [
@@ -272,15 +272,14 @@
         "qwen/qwen-plus",
         "cognitivecomputations/dolphin-mistral-24b-venice-edition",
         "qwen/qwen3-coder-flash",
-        "mistralai/codestral-2508",
         "qwen/qwen3-next-80b-a3b-instruct",
+        "mistralai/codestral-2508",
         "deepseek/deepseek-chat-v3-0324"
       ],
       "avoid": [
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "google/lyria-4",
-        "scaledown/toolcall-fast:free",
         "scaledown/toolcall:free"
       ]
     },
@@ -291,8 +290,8 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "inclusionai/ling-3.0-flash",
-        "nvidia/nemotron-3.5-lightning",
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest",
         "openai/gpt-oss-20b:batch"
       ],
       "high_reasoning": [],
@@ -303,8 +302,8 @@
         "~unbiased/pareto-latest",
         "scaledown/extract",
         "scaledown/summarize",
-        "mistralai/mistral-nemo",
-        "sao10k/l3-lunaris-8b"
+        "scaledown/toolcall-fast",
+        "mistralai/mistral-nemo"
       ],
       "free": [],
       "fallback": [
@@ -332,7 +331,6 @@
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "google/lyria-4",
-        "scaledown/toolcall-fast:free",
         "scaledown/toolcall:free"
       ]
     },
@@ -344,9 +342,9 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "inclusionai/ling-3.0-flash",
         "z-ai/glm-5.3-flash:batch",
-        "thinkingmachines/inkling-2-mini"
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest"
       ],
       "cheap": [
         "nvidia/switchyard",
@@ -355,8 +353,8 @@
         "~unbiased/pareto-latest",
         "scaledown/extract",
         "scaledown/summarize",
-        "mistralai/mistral-nemo",
-        "sao10k/l3-lunaris-8b"
+        "scaledown/toolcall-fast",
+        "mistralai/mistral-nemo"
       ],
       "free": [],
       "fallback": [
@@ -376,15 +374,14 @@
         "qwen/qwen-plus",
         "cognitivecomputations/dolphin-mistral-24b-venice-edition",
         "qwen/qwen3-coder-flash",
-        "mistralai/codestral-2508",
         "qwen/qwen3-next-80b-a3b-instruct",
+        "mistralai/codestral-2508",
         "deepseek/deepseek-chat-v3-0324"
       ],
       "avoid": [
         "google/lyria-3-clip-preview",
         "google/lyria-3-pro-preview",
         "google/lyria-4",
-        "scaledown/toolcall-fast:free",
         "scaledown/toolcall:free"
       ]
     },
@@ -395,8 +392,8 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "inclusionai/ling-3.0-flash",
-        "nvidia/nemotron-3.5-lightning",
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest",
         "openai/gpt-oss-20b:batch"
       ],
       "high_reasoning": [],
@@ -407,8 +404,8 @@
         "~unbiased/pareto-latest",
         "scaledown/extract",
         "scaledown/summarize",
-        "mistralai/mistral-nemo",
-        "sao10k/l3-lunaris-8b"
+        "scaledown/toolcall-fast",
+        "mistralai/mistral-nemo"
       ],
       "free": [
         "google/gemma-4-26b-a4b-it:free",
@@ -425,10 +422,10 @@
         "thinkingmachines/inkling-2-mini",
         "upstage/solar-mini-4-5",
         "qwen/qwen4-35b-a3b",
+        "tencent/hy4-flash",
         "cohere/command-r7b-12-2024",
         "google/gemma-3-12b-it",
-        "rekaai/reka-edge",
-        "qwen/qwen4-35b-a3b:tee"
+        "rekaai/reka-edge"
       ],
       "candidate": [],
       "unknown": [
@@ -437,8 +434,8 @@
         "qwen/qwen-plus",
         "cognitivecomputations/dolphin-mistral-24b-venice-edition",
         "qwen/qwen3-coder-flash",
-        "mistralai/codestral-2508",
         "qwen/qwen3-next-80b-a3b-instruct",
+        "mistralai/codestral-2508",
         "deepseek/deepseek-chat-v3-0324"
       ],
       "avoid": []
@@ -450,8 +447,8 @@
         "openrouter/auto-code",
         "openrouter/pareto-code",
         "typesafe/jev-router",
-        "inclusionai/ling-3.0-flash",
-        "nvidia/nemotron-3.5-lightning",
+        "deepseek/deepseek-v4.1-flash-1214",
+        "~deepseek/deepseek-flash-latest",
         "openai/gpt-oss-20b:batch"
       ],
       "high_reasoning": [],
@@ -462,8 +459,8 @@
         "~unbiased/pareto-latest",
         "scaledown/extract",
         "scaledown/summarize",
-        "mistralai/mistral-nemo",
-        "sao10k/l3-lunaris-8b"
+        "scaledown/toolcall-fast",
+        "mistralai/mistral-nemo"
       ],
       "free": [],
       "fallback": [
@@ -471,10 +468,10 @@
         "thinkingmachines/inkling-2-mini",
         "upstage/solar-mini-4-5",
         "qwen/qwen4-35b-a3b",
+        "tencent/hy4-flash",
         "cohere/command-r7b-12-2024",
         "google/gemma-3-12b-it",
-        "rekaai/reka-edge",
-        "qwen/qwen4-35b-a3b:tee"
+        "rekaai/reka-edge"
       ],
       "candidate": [],
       "unknown": [
@@ -483,8 +480,8 @@
         "qwen/qwen-plus",
         "cognitivecomputations/dolphin-mistral-24b-venice-edition",
         "qwen/qwen3-coder-flash",
-        "mistralai/codestral-2508",
         "qwen/qwen3-next-80b-a3b-instruct",
+        "mistralai/codestral-2508",
         "deepseek/deepseek-chat-v3-0324"
       ],
       "avoid": [
